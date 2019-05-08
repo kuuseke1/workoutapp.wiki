@@ -1,5 +1,5 @@
 # Andmete liikumise diagramm:
-https://i.imgur.com/WemSR9z.png 
+https://i.imgur.com/xZIN2bZ.png
 
 # Andmebaasi diagramm:
-https://i.imgur.com/7sVjKR1.png
+https://i.imgur.com/dLc96CK.png
